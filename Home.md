@@ -12,8 +12,11 @@ In the future, you'll be able to add and work with new dashboards in Robort with
                                 </select>
                             </div>
 ```
-Under the latest <option value=...></option> and before</select>, you'll add a configuration option for the dashboard you're creating.
+Under the latest <option value=...></option> and before</select>, you'll add a configuration option for the dashboard you're creating.<br>
+```
 <option value="competition_name">[year] - Competition</option>
+```
+<br>
 Replace "competition_name" with the <b>NAME OF THE DASHBOARD JSON FILE</b>. If it is not exactly the same, your config option <b>WILL NOT WORK.</b>
 Replace "[year]" with the year the competition took place.
 Replace "Competition" with the name of the Competition.
