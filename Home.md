@@ -29,3 +29,4 @@ Copy [this entire block of code](https://github.com/tee-bee/RobortWiki/wiki/Robo
 
 #### "fieldImage": "images/.png",
 **This line controls the background image you see on the field dashboard.** In order for this to display properly, you should upload a 
+**__1536x664px** size image of the field to the images directory. This should be as clean as possible and can usually be found via the game manual, Chief Delphi, etc. [Example here.](https://github.com/Skac121245/Robort/blob/robortOfficialPlusScouting/images/reefscapefield.png?raw=true). You might need to do some resizing or tweaking as well. This should be uploaded under naming convention "[competition]field.png"
