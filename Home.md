@@ -23,5 +23,9 @@ Replace "Competition" with the name of the Competition.
 ***
 ### Creating your dashboard file
 Make a new JSON file in the dashboard directory (it has Crescendo.json, Reefscape.json, etc). It should be titled [what you replaced "competition_name" with earlier].json `For example, if I replaced "competition_name" with beep, my file should be called beep.json.`
+(From here on out, I'll be working under the assumption that my competition name is "beep".)
 
 Copy [this entire block of code](https://github.com/tee-bee/RobortWiki/wiki/Robort-JSON-Template) into your file. We'll walk through what to do to make changes step by step next.
+
+#### "fieldImage": "images/.png",
+**This line controls the background image you see on the field dashboard.** In order for this to display properly, you should upload a 
