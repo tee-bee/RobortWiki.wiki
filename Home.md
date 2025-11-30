@@ -1,5 +1,4 @@
 # Creating a Robort JSON Dashboard
-***
 ### Adding your JSON to configuration
 In the future, you'll be able to add and work with new dashboards in Robort without touching the code. For now, you'll need to make dashboards selectable by **modifying the configuration drop down directly.**
 Go to Config_tab.html to the section of the code that looks like this (corresponding to the dashboards drop down):
@@ -17,7 +16,12 @@ Under the latest <option value=...></option> and before</select>, you'll add a c
 ```
 <option value="competition_name">[year] - Competition</option>
 ```
-<br>
-Replace "competition_name" with the <b>NAME OF THE DASHBOARD JSON FILE</b>. If it is not exactly the same, your config option <b>WILL NOT WORK.</b>
+
+Replace "competition_name" with the <b>NAME OF THE DASHBOARD JSON FILE</b>. If it is not exactly the same, your config option **WILL NOT WORK.**
 Replace "[year]" with the year the competition took place.
 Replace "Competition" with the name of the Competition.
+***
+### Creating your dashboard file
+Make a new JSON file in the dashboard directory (it has Crescendo.json, Reefscape.json, etc). It should be titled [what you replaced "competition_name" with earlier].json `For example, if I replaced "competition_name" with beep, my file should be called beep.json.`
+
+Copy [this entire block of code](https://github.com/tee-bee/RobortWiki/wiki/Robort-JSON-Template) into your file. We'll walk through what to do to make changes step by step next.
