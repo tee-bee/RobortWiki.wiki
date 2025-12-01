@@ -28,26 +28,22 @@
         "position5": {
           "id": "position-btn-p5",
           "top": "%",
-          "left": "%",
-          "name": "Position 4"
+          "left": "%"
         },
         "position6": {
           "id": "position-btn-p6",
           "top": "%",
-          "left": "%",
-          "name": "Position 5"
+          "left": "%"
         },
         "position7": {
           "id": "position-btn-p7",
           "top": "%",
-          "left": "%",
-          "name": "Position 6"
+          "left": "%"
         },
         "position8": {
           "id": "position-btn-p8",
           "top": "%",
-          "left": "%",
-          "hide": true
+          "left": "%"
         }
       },
       "driverStations": {
