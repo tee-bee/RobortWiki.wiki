@@ -63,10 +63,53 @@ This is what a position container with the maximum possible attributes *could* l
 ```
 Let's break this down line by line.
 
-The initial **"position1"** and **id** attribute should NEVER change. Leave this the way they are in the template.
+The initial **"position1"** and **id** attribute should NEVER change. Leave these the way they are in the template.
 
 Think of the **top** and **left** attributes as a block on *top* or to the *left* of an element on the page. The greater a top percentage, the larger the block on *top*, meaning the element will get pushed down. The greater a left percentage, the larger the block to the *left*, meaning to the element will get pushed right. The same logic applies for decreasing percentages.
 
 The **name** attribute is redundant (meaning you don't need to include it) unless you have fewer than EIGHT places (four per alliance side) where robots can begin the match. 
 
-If you do have fewer, you will need to use the **name** attribute in tandem with the **hide** attribute. As of 12/1/2025, the position buttons are hardcoded- the first four correspond to the blue alliance, while the last four correspond to the red alliance. This means if you want, say, three positions per alliance, you would need to **hide** Position 4 and Position 8 `("hide": false")` and **name** Position 5, 6, and 7 to Position 4, 5, and 6 respectively `("name": "Position 4", etc)`.
+If you do have fewer, you will need to use the **name** attribute in tandem with the **hide** attribute. As of 12/1/2025, the position buttons are hardcoded- the first four elements always correspond to the blue alliance, while the last four elements always correspond to the red alliance. This means if you want, say, three positions per alliance, you would need to **hide** Position 4 and Position 8 `("hide": true")` and **name** Position 5, 6, and 7 to Position 4, 5, and 6 respectively `("name": "Position 4", etc)`.
+
+(Note: ``"hide": false`` is redundant. If you're showing a button, it's already visible, and you don't need to call the attribute.)
+
+### driverStations
+
+```
+"driverStations": {
+        "driverStation1_BLUE": {
+          "id": "driver-station-btn-1",
+          "top": "%",
+          "left": "%"
+        },
+        "driverStation2_BLUE": {
+          "id": "driver-station-btn-2",
+          "top": "%",
+          "left": "%"
+        },
+        "driverStation3_BLUE": {
+          "id": "driver-station-btn-3",
+          "top": "%",
+          "left": "%"
+        },
+        "driverStation1_RED": {
+          "id": "driver-station-btn-4",
+          "top": "%",
+          "left": "%"
+        },
+        "driverStation2_RED": {
+          "id": "driver-station-btn-5",
+          "top": "%",
+          "left": "%"
+        },
+        "driverStation3_RED": {
+          "id": "driver-station-btn-6",
+          "top": "%",
+          "left": "%"
+        }
+      },
+```
+
+The initial **"driverStation[num]_[alliance]"** and **id** attribute should NEVER change. Leave these the way they are in the template.
+
+The only attributes you can control for these are **top** and **left**. Think of the **top** and **left** attributes as a block on *top* or to the *left* of an element on the page. The greater a top percentage, the larger the block on *top*, meaning the element will get pushed down. The greater a left percentage, the larger the block to the *left*, meaning to the element will get pushed right. The same logic applies for decreasing percentages.
