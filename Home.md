@@ -200,3 +200,54 @@ The **name** attribute is should be customized according to the name/function of
 (Note: ``"hide": false`` is redundant. If you're showing a button, it's already visible, and you don't need to call the attribute.)
 
 ### teleop
+**Broadly-we are still working within buttonPositions-this codeblock AND additionalActions (below) controls every button you will ever use in the TELEOP PHASE of a match.**
+```
+"teleop": {
+      "": {
+        "id": "",
+        "top": "px",
+        "left": "%",
+        "width": "px",
+        "height": "px",
+        "name": "",
+        "color": "",
+        "size": "",
+        "actionType": "",
+        "customAttribute": true
+      }
+    }
+```
+
+This block of code
+
+```
+      "": {
+        "id": "",
+        "top": "px",
+        "left": "%",
+        "width": "px",
+        "height": "px",
+        "name": "",
+        "color": "",
+        "size": "",
+        "actionType": "",
+        "customAttribute": true
+      }
+```
+represents a generic teleop BUTTON and can be copied as many times as necessary. All you need to do is add a comma after the final closing bracket every time you add a new button (the final closing bracket should not have a comma).
+
+```
+"": {
+        "id": "",
+```
+
+Unlike the auto buttons, you can give a teleop button any ID you want. The only thing you need to be aware of is that the name in ``""`` should be the same as the name in ``"id": ""``.
+
+**top** must be written with unit **px** (pixels) (e.g. 300px) and **left** must be written with unit **%**.
+
+Think of the **top** and **left** attributes as a block on *top* or to the *left* of an element on the page. The greater a top percentage, the larger the block on *top*, meaning the element will get pushed down. The greater a left percentage, the larger the block to the *left*, meaning to the element will get pushed right. The same logic applies for decreasing percentages.
+
+**name** should be the name of the button, according to its function (e.g. if you want users to press the button when [Game Piece] is scored in [Structure], you would call it Game Piece [Structure]). 
+
+*Don't get ahead of yourself here!* We have sub-actions that you can make as well, so you should only account for the broadest possible actions at this point in the code. For example, if I can score in level 1, 2, and 3 in [Structure], I would *still* call the button "Game Piece [Structure]". We'll worry about sub-actions in a little bit. 
+
