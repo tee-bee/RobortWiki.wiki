@@ -4,7 +4,7 @@ In the future, you'll be able to add and work with new dashboards in Robort with
 Go to Config_tab.html to the section of the code that looks like this (corresponding to the dashboards drop down):
 ```
 <div class="form-group">
-                                <label for="compOption">What compzetition season would you like to use?</label>
+                                <label for="compOption">What competition season would you like to use?</label>
                                 <select id="compOption" class="form-control bg-dark">
                                     <option value="Reefscape">2025 - Reefscape</option>
                                     <option value="Crescendo">2024 - Crescendo</option>
@@ -251,3 +251,6 @@ Think of the **top** and **left** attributes as a block on *top* or to the *left
 
 *Don't get ahead of yourself here!* We have sub-actions that you can make as well, so you should only account for the broadest possible actions at this point in the code. For example, if I can score in level 1, 2, and 3 in [Structure], I would *still* call the button "Game Piece [Structure]". We'll worry about sub-actions in a little bit. 
 
+The **color** attribute takes named colors, hex codes, RGB/RGBA, and HSL/HSLA.
+
+As of 12/1/2025, the **size** attribute is a little bit hardcoded and corresponds to how large your button text is. If you want it a little larger, type "large"; anything other entry will default to a "small" font size.
