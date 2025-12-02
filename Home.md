@@ -29,4 +29,44 @@ Copy [this entire block of code](https://github.com/tee-bee/RobortWiki/wiki/Robo
 
 #### "fieldImage": "images/.png",
 **This line controls the background image you see on the field dashboard.** In order for this to display properly, you should upload a 
-**__1536x664px** size image of the field to the images directory. This should be as clean as possible and can usually be found via the game manual, Chief Delphi, etc. [Example here.](https://github.com/Skac121245/Robort/blob/robortOfficialPlusScouting/images/reefscapefield.png?raw=true). You might need to do some resizing or tweaking as well. This should be uploaded under naming convention "[competition]field.png"
+**__1536x664px** size image of the field to the images directory. This should be as clean as possible and can usually be found via the game manual, Chief Delphi, etc. [Example here](https://github.com/Skac121245/Robort/blob/robortOfficialPlusScouting/images/reefscapefield.png?raw=true). You might need to do some resizing or tweaking as well. This should be uploaded under naming convention "[competition]field.png"
+
+#### buttonPositions
+**Broadly, this codeblock controls every button you will ever use in a Robort dashboard.**
+The **"field"** codeblock controls all the buttons mapped to the field (robot positions, driver station locations, game piece buttons), and the "positions" codeblock controls all the position buttons (which show where a robot is starting on the field).
+*Don't get them confused- buttonPositions =/= position buttons!*
+```
+"buttonPositions": {
+    "field": {
+      "positions": {
+        "position1": {
+          "id": "position-btn-p1",...
+        },
+        "position2": {
+          "id": "position-btn-p2",...
+        },...
+        "position8": {
+          "id": "position-btn-p8",...
+        }
+      }
+```
+Don't change any of the code that looks like this. YOU ALSO CANNOT REMOVE ANY POSITION CONTAINERS. You're only responsible for four attributes: **top**, **left**, **name**, and **hide**.
+This is what a position container with the maximum possible attributes *could* look like:
+```
+"position1": {
+          "id": "position-btn-p1",
+          "top": "30%",
+          "left": "50%",
+          "name": "Position 3",
+          "hide": false;
+        },...
+```
+Let's break this down line by line.
+
+The initial **"position1"** and **id** attribute should NEVER change. Leave this the way they are in the template.
+
+Think of the **top** and **left** attributes as a block on *top* or to the *left* of an element on the page. The greater a top percentage, the larger the block on *top*, meaning the element will get pushed down. The greater a left percentage, the larger the block to the *left*, meaning to the element will get pushed right. The same logic applies for decreasing percentages.
+
+The **name** attribute is redundant (meaning you don't need to include it) unless you have fewer than EIGHT places (four per alliance side) where robots can begin the match. 
+
+If you do have fewer, you will need to use the **name** attribute in tandem with the **hide** attribute. As of 12/1/2025, the position buttons are hardcoded- the first four correspond to the blue alliance, while the last four correspond to the red alliance. This means if you want, say, three positions per alliance, you would need to **hide** Position 4 and Position 8 `("hide": false")` and **name** Position 5, 6, and 7 to Position 4, 5, and 6 respectively `("name": "Position 4", etc)`.
