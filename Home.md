@@ -113,3 +113,90 @@ If you do have fewer, you will need to use the **name** attribute in tandem with
 The initial **"driverStation[num]_[alliance]"** and **id** attribute should NEVER change. Leave these the way they are in the template.
 
 The only attributes you can control for these are **top** and **left**. Think of the **top** and **left** attributes as a block on *top* or to the *left* of an element on the page. The greater a top percentage, the larger the block on *top*, meaning the element will get pushed down. The greater a left percentage, the larger the block to the *left*, meaning to the element will get pushed right. The same logic applies for decreasing percentages.
+
+#### notes
+
+```
+"notes": {
+        "notebtn1": {
+          "id": "notebtn1",
+          "top": "%",
+          "left": "%",
+          "name": ""
+        },
+        "notebtn2": {
+          "id": "notebtn2",
+          "top": "%",
+          "left": "%",
+          "name": ""
+        },
+        "notebtn3": {
+          "id": "notebtn3",
+          "top": "%",
+          "left": "%",
+          "name": ""
+        },
+        "notebtn4": {
+          "id": "notebtn4",
+          "top": "%",
+          "left": "%",
+          "name": ""
+        },
+        "notebtn5": {
+          "id": "notebtn5",
+          "top": "%",
+          "left": "%",
+          "name": ""
+        },
+        "notebtn6": {
+          "id": "notebtn6",
+          "top": "%",
+          "left": "%",
+          "name": ""
+        },
+        "notebtn7": {
+          "id": "notebtn7",
+          "top": "%",
+          "left": "%",
+          "name": ""
+        },
+        "notebtn8": {
+          "id": "notebtn8",
+          "top": "%",
+          "left": "%",
+          "name": ""
+        },
+        "notebtn9": {
+          "id": "notebtn9",
+          "top": "%",
+          "left": "%",
+          "name": ""
+        },
+        "notebtn10": {
+          "id": "notebtn10",
+          "top": "%",
+          "left": "%",
+          "name": ""
+        },
+        "notebtn11": {
+          "id": "",
+          "top": "%",
+          "left": "%",
+          "name": ""
+        }
+      }
+    },
+```
+"Notes?? What could notes possibly be??" you ask...
+
+They're game pieces laid out at the start of a match. We built Robort for the Crescendo game first and foremost (which used notes as game pieces), and this is a hardcoded remnant. For now, you'll just have to live with it. Sorry!
+
+The initial **"notebtn[num]"** and **id** attribute should NEVER change. Leave these the way they are in the template.
+
+Think of the **top** and **left** attributes as a block on *top* or to the *left* of an element on the page. The greater a top percentage, the larger the block on *top*, meaning the element will get pushed down. The greater a left percentage, the larger the block to the *left*, meaning to the element will get pushed right. The same logic applies for decreasing percentages.
+
+The **name** attribute is should be customized according to the name/function of the game piece AND accommodate for redundancies when you have fewer than 11 game pieces. Their default names are "Note 1, Note 2... Note 11". If you do have fewer, you will need to use the **name** attribute in tandem with the **hide** attribute, as all the game piece elements are hardcoded. 
+
+(Note: ``"hide": false`` is redundant. If you're showing a button, it's already visible, and you don't need to call the attribute.)
+
+### teleop
