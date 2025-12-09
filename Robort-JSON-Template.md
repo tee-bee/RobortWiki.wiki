@@ -140,7 +140,7 @@
           "name": ""
         },
         "notebtn11": {
-          "id": "",
+          "id": "notebtn11",
           "top": "%",
           "left": "%",
           "name": ""
@@ -184,7 +184,7 @@
         "color": "",
         "size": ""
       },
-      "generatorLeftBLUE": {
+      "": {
         "id": "",
         "top": "px",
         "left": "%",
@@ -194,7 +194,7 @@
         "color": "",
         "size": ""
       },
-      "generatorRightBLUE": {
+      "": {
         "id": "",
         "top": "px",
         "left": "%",
