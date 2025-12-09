@@ -23,7 +23,7 @@ Replace "Competition" with the name of the Competition.
 
 As far as testing / viewing your changes is considered, you should be using scoutingUI.html. This is where the main interface will appear.
 
-In order to switch to the dashboard you've just created, open scoutingUI.html and click the home page button, then go to Configure and open the 'Competition Settings' dropdown. Click on the one corresponding to your new dashboard, save, then open Scouting -> Scouting UI in the navbar to get back to where you started.
+In order to switch to the dashboard you've just created, open scoutingUI.html in your browser and click the home page button, then go to Configure and open the 'Competition Settings' dropdown. Click on the one corresponding to your new dashboard, save, then open Scouting -> Scouting UI in the navbar to get back to where you started.
 ***
 ## Creating your dashboard file
 Make a new JSON file in the dashboard directory (it has Crescendo.json, Reefscape.json, etc). It should be titled [what you replaced "competition_name" with earlier].json `For example, if I replaced "competition_name" with beep, my file should be called beep.json.`
