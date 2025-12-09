@@ -195,6 +195,8 @@ The only attributes you can control for these are **top** and **left**. Think of
 
 They're game pieces laid out at the start of a match. We built Robort for the Crescendo game first and foremost (which used notes as game pieces), and this is a hardcoded remnant. For now, you'll just have to live with it. Sorry!
 
+Please *note* that you may have to get creative with the note placement. Sometimes there are more than eleven game pieces on the field, and we currently only have 11 buttons to use! You might consider using arrow emojis or something of that nature to make a button for a general *area* of game pieces, rather than one specific game piece. It's up to you!
+
 The initial **"notebtn[num]"** and **id** attribute should NEVER change. Leave these the way they are in the template.
 
 Think of the **top** and **left** attributes as a block on *top* or to the *left* of an element on the page. The greater a top percentage, the larger the block on *top*, meaning the element will get pushed down. The greater a left percentage, the larger the block to the *left*, meaning to the element will get pushed right. The same logic applies for decreasing percentages.
