@@ -251,7 +251,7 @@ Unlike the auto buttons, you can give a teleop button any ID you want. The only 
 
 **top** must be written with unit **px** (pixels) (e.g. 300px) and **left** must be written with unit **%**.
 
-Think of the **top** and **left** attributes as a block on *top* or to the *left* of an element on the page. The greater a top percentage, the larger the block on *top*, meaning the element will get pushed down. The greater a left percentage, the larger the block to the *left*, meaning to the element will get pushed right. The same logic applies for decreasing percentages.
+Think of the **top** and **left** attributes as a block on *top* or to the *left* of an element on the page. The greater a top # of pixels, the larger the block on *top*, meaning the element will get pushed down. The greater a left percentage, the larger the block to the *left*, meaning to the element will get pushed right. The same logic applies for decreasing percentages.
 
 **name** should be the name of the button, according to its function (e.g. if you want users to press the button when [Game Piece] is scored in [Structure], you would call it Game Piece [Structure]). 
 
@@ -260,3 +260,56 @@ Think of the **top** and **left** attributes as a block on *top* or to the *left
 The **color** attribute takes named colors, hex codes, RGB/RGBA, and HSL/HSLA.
 
 As of 12/1/2025, the **size** attribute is a little bit hardcoded and corresponds to how large your button text is. If you want it a little larger, type "large"; anything other entry will default to a "small" font size.
+
+**actionType** should be set to "score" if there's really only one pathway for scoring (let's say there's a hole without levels that, when scored in, grants points immediately), and "pickup" if there are multiple (let's say level 1, level 2, level 3, level 4).
+
+This is where **additionalActions** come in... (also, don't touch " "customAttribute": true" ")
+
+### additionalActions / endgame
+
+```
+"endgame": {
+      "": {
+        "id": "",
+        "top": "px",
+        "left": "%",
+        "width": "px",
+        "height": "px",
+        "name": "",
+        "color": "",
+        "size": ""
+      },
+      "": {
+        "id": "",
+        "top": "px",
+        "left": "%",
+        "width": "px",
+        "height": "px",
+        "name": "",
+        "color": "",
+        "size": ""
+      },
+      "": {
+        "id": "",
+        "top": "px",
+        "left": "%",
+        "width": "px",
+        "height": "px",
+        "name": "",
+        "color": "",
+        "size": ""
+      }
+    },
+```
+
+**additionalActions** controls the buttons that appear when you click on a "pickup" actionType button. 
+
+**endgame** controls the buttons that appear in the endgame phase of the match. You will want to do your best to either
+A) line these up with the actual endgame structures on the field (meaning smaller, centered buttons)
+B) OR style them like the teleop buttons, large and off to the side. 
+
+Try to color them based on the corresponding alliance. Naming should be pretty straightforward as well; for example, here's an example from the Crescendo game: "Stage Left RED, Center Stage RED, Stage Right RED, Stage Left BLUE..."
+
+You don't need to simplify TOO MUCH- assume the person reading has a basic understanding of the game and its features.
+
+Creating these work exactly the same as teleop, so look to that if you're not sure how the attributes here work. The only difference is there's no **actionType** and **customAttribute** attributes. 
