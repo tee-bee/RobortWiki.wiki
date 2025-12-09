@@ -268,7 +268,19 @@ This is where **additionalActions** come in... (also, don't touch " "customAttri
 ### additionalActions / endgame
 
 ```
-"endgame": {
+"additionalActions": {
+      "": {
+        "id": "",
+        "top": "px",
+        "left": "%",
+        "width": "px",
+        "height": "px",
+        "name": "",
+        "color": "",
+        "size": ""
+      }
+    },
+    "endgame": {
       "": {
         "id": "",
         "top": "px",
@@ -301,6 +313,19 @@ This is where **additionalActions** come in... (also, don't touch " "customAttri
       }
     },
 ```
+Here's the generic block of code to copy when you want to make a new additional action or endgame button (refer to the teleop generic block for more details):
+```
+"": {
+        "id": "",
+        "top": "px",
+        "left": "%",
+        "width": "px",
+        "height": "px",
+        "name": "",
+        "color": "",
+        "size": ""
+      }
+```
 
 **additionalActions** controls the buttons that appear when you click on a "pickup" actionType button. 
 
@@ -312,4 +337,70 @@ Try to color them based on the corresponding alliance. Naming should be pretty s
 
 You don't need to simplify TOO MUCH- assume the person reading has a basic understanding of the game and its features.
 
-Creating these work exactly the same as teleop, so look to that if you're not sure how the attributes here work. The only difference is there's no **actionType** and **customAttribute** attributes. 
+Creating these works exactly the same as teleop, so look to that if you're not sure how the attributes here work. The only difference is there's no **actionType** and **customAttribute** attributes. 
+
+### endgameOutcome
+```
+ "endgameOutcome": {
+      "": {
+        "id": "",
+        "name": "",
+        "top": "px",
+        "left": "px",
+        "width": "px",
+        "height": "px",
+        "color": "",
+        "size": ""
+      },
+      "": {
+        "id": "",
+        "name": "",
+        "top": "px",
+        "left": "px",
+        "width": "px",
+        "height": "px",
+        "color": "",
+        "size": ""
+      },
+      "": {
+        "id": "",
+        "name": "",
+        "top": "px",
+        "left": "px",
+        "width": "px",
+        "height": "px",
+        "color": "",
+        "size": ""
+      }
+    },
+```
+Same logic here as **additionalActions**, except for endgame instead of teleop. Any action that would follow getting to an endgame spot should be added here. 
+
+Here's the generic block of code to copy when you want to make a new endgame outcome button (refer to the teleop generic block for more details):
+```
+"": {
+        "id": "",
+        "top": "px",
+        "left": "%",
+        "width": "px",
+        "height": "px",
+        "name": "",
+        "color": "",
+        "size": ""
+      }
+```
+
+Don't touch any of this:
+```
+ "addtop": -10,
+    "jsonAttributes": {
+      "matchNumber": "matchNumber",
+      "teamNumber": "teamNumber",
+      "scoutingData": "scoutingData",
+      "teleopActions": "teleopActions",
+      "endgameActions": "endgameActions",
+      "notes": "notes"
+    }
+```
+
+And you're done! Wowza! You should've created a complete dashboard at this point! Contact @teebeeYT on Discord if you have any questions :)
