@@ -12,7 +12,7 @@ Go to Config_tab.html to the section of the code that looks like this (correspon
                                 </select>
                             </div>
 ```
-Under the latest <option value=...></option> and before</select>, you'll add a configuration option for the dashboard you're creating.<br>
+Under the latest `<option value=...></option>` and before `</select>`, you'll add a configuration option for the dashboard you're creating.<br>
 ```
 <option value="competition_name">[year] - Competition</option>
 ```
