@@ -206,7 +206,7 @@
       }
     },
     "endgameOutcome": {
-      "Park": {
+      "": {
         "id": "",
         "name": "",
         "top": "px",
@@ -216,7 +216,7 @@
         "color": "",
         "size": ""
       },
-      "Hang": {
+      "": {
         "id": "",
         "name": "",
         "top": "px",
@@ -226,7 +226,7 @@
         "color": "",
         "size": ""
       },
-      "Hang + Level": {
+      "": {
         "id": "",
         "name": "",
         "top": "px",
