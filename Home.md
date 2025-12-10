@@ -1,7 +1,9 @@
 # Creating a Robort JSON Dashboard
+Any of the clickable links in this guide shows **images or GIFs** that demonstrate whatever is being discussed. If you're confused, check them out!
 ## Adding your JSON to configuration
 In the future, you'll be able to add and work with new dashboards in Robort without touching the code. For now, you'll need to make dashboards selectable by **modifying the configuration drop down directly.**
 Go to Config_tab.html to the section of the code that looks like this (corresponding to the dashboards drop down):
+
 ```
 <div class="form-group">
                                 <label for="compOption">What competition season would you like to use?</label>
