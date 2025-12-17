@@ -2,7 +2,7 @@
 Any of the clickable links in this guide shows **images or GIFs** that demonstrate whatever is being discussed. If you're confused, check them out!
 ## Adding your JSON to configuration
 In the future, you'll be able to add and work with new dashboards in Robort without touching the code. For now, you'll need to make dashboards selectable by **modifying the configuration drop down directly.**
-Go to [Config_tab.html](https://github.com/tee-bee/RobortWiki/blob/main/wiki-images/config_tab_location.png) to the section of the code that looks like this (corresponding to the dashboards drop down):
+Go to [Config_tab.html](https://github.com/tee-bee/RobortWiki/blob/main/wiki-images/config_tab_location.png) to the section of the code that looks like [this](https://github.com/tee-bee/RobortWiki/blob/main/wiki-images/find_form_group.png) (corresponding to the dashboards drop down):
 
 ```
 <div class="form-group">
@@ -19,13 +19,13 @@ Under the latest `<option value=...></option>` and before `</select>`, you'll ad
 <option value="competition_name">[year] - Competition</option>
 ```
 
-Replace "competition_name" with the <b>NAME OF THE DASHBOARD JSON FILE</b>. If it is not exactly the same, your config option **WILL NOT WORK.**
+Replace "competition_name" with the <b>NAME OF THE DASHBOARD JSON FILE</b>. This is created in the next step; look a bit ahead if you're not sure what this name should be. If it is not exactly the same, your config option **WILL NOT WORK.**
 Replace "[year]" with the year the competition took place.
 Replace "Competition" with the name of the Competition.
 
 As far as testing / viewing your changes is considered, you should be using scoutingUI.html. This is where the main interface will appear.
 
-In order to switch to the dashboard you've just created, open scoutingUI.html in your browser and click the home page button, then go to Configure and open the 'Competition Settings' dropdown. Click on the one corresponding to your new dashboard, save, then open Scouting -> Scouting UI in the navbar to get back to where you started.
+In order to switch to the dashboard you've just created, open scoutingUI.html in your browser and click the home page button, then go to Configure and [open the 'Competition Settings' dropdown](https://github.com/tee-bee/RobortWiki/blob/main/wiki-images/config_settings_tab.png). Click on the one corresponding to your new dashboard, save, then open Scouting -> Scouting UI in the navbar to get back to where you started.
 ***
 ## Creating your dashboard file
 Make a new JSON file in the dashboard directory (it has Crescendo.json, Reefscape.json, etc). It should be titled [what you replaced "competition_name" with earlier].json `For example, if I replaced "competition_name" with beep, my file should be called beep.json.`
@@ -33,7 +33,7 @@ Make a new JSON file in the dashboard directory (it has Crescendo.json, Reefscap
 
 Copy [this entire block of code](https://github.com/tee-bee/RobortWiki/wiki/Robort-JSON-Template) into your file. We'll walk through what to do to make changes step by step next.
 
-### "fieldImage": "images/.png",
+### ["fieldImage": "images/.png",](https://github.com/tee-bee/RobortWiki/blob/main/wiki-images/fieldimage.png)
 **This line controls the background image you see on the field dashboard.** In order for this to display properly, you should upload a 
 **__1536x664px** size image of the field to the images directory. This should be as clean as possible and can usually be found via the game manual, Chief Delphi, etc. [Example here](https://github.com/Skac121245/Robort/blob/robortOfficialPlusScouting/images/reefscapefield.png?raw=true). You might need to do some resizing or tweaking as well. This should be uploaded under naming convention "[competition]field.png"
 
@@ -79,7 +79,7 @@ If you do have fewer, you will need to use the **name** attribute in tandem with
 
 (Note: ``"hide": false`` is redundant. If you're showing a button, it's already visible, and you don't need to call the attribute.)
 
-#### driverStations
+#### [driverStations](https://github.com/tee-bee/RobortWiki/blob/main/wiki-images/driverstations.png)
 
 ```
 "driverStations": {
@@ -120,7 +120,7 @@ The initial **"driverStation[num]_[alliance]"** and **id** attribute should NEVE
 
 The only attributes you can control for these are **top** and **left**. Think of the **top** and **left** attributes as a block on *top* or to the *left* of an element on the page. The greater a top percentage, the larger the block on *top*, meaning the element will get pushed down. The greater a left percentage, the larger the block to the *left*, meaning to the element will get pushed right. The same logic applies for decreasing percentages.
 
-#### notes
+#### [notes](https://github.com/tee-bee/RobortWiki/blob/main/wiki-images/gamepieces.png)
 
 ```
 "notes": {
@@ -207,7 +207,7 @@ The **name** attribute is should be customized according to the name/function of
 
 (Note: ``"hide": false`` is redundant. If you're showing a button, it's already visible, and you don't need to call the attribute.)
 
-### teleop
+### [teleop](https://github.com/tee-bee/RobortWiki/blob/main/wiki-images/teleop.png)
 **Broadly-we are still working within buttonPositions-this codeblock AND additionalActions (below) controls every button you will ever use in the TELEOP PHASE of a match.**
 ```
 "teleop": {
@@ -267,7 +267,7 @@ As of 12/1/2025, the **size** attribute is a little bit hardcoded and correspond
 
 This is where **additionalActions** come in... (also, don't touch " "customAttribute": true" ")
 
-### additionalActions / endgame
+### additionalActions / [endgame](https://github.com/tee-bee/RobortWiki/blob/main/wiki-images/endgame.png)
 
 ```
 "additionalActions": {
