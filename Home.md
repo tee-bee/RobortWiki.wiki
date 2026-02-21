@@ -118,7 +118,7 @@ If you do have fewer, you will need to use the **name** attribute in tandem with
 
 The initial **"driverStation[num]_[alliance]"** and **id** attribute should NEVER change. Leave these the way they are in the template.
 
-The only attributes you can control for these are **top** and **left**. Think of the **top** and **left** attributes as a block on *top* or to the *left* of an element on the page. The greater a top percentage, the larger the block on *top*, meaning the element will get pushed down. The greater a left percentage, the larger the block to the *left*, meaning to the element will get pushed right. The same logic applies for decreasing percentages.
+The only attributes you can control for these are **top** and **left**. Think of the **top** and **left** attributes as a block on *top* or to the *left* of an element on the page. The greater a top percentage, the larger the block on *top*, meaning the element will get pushed down. The greater a left percentage, the larger the block to the *left*, meaning to the element will get pushed right. The same logic applies for decreasing percentages. [Note: make sure these percentages are higher than 0%- it will otherwise break some code that's meant to block out buttons during gameplay]
 
 #### [notes](https://github.com/tee-bee/RobortWiki/blob/main/wiki-images/gamepieces.png)
 
